@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src= "{{ url_for('static', filename = 'script.js')}}" defer></script>
+    <title>Página Python</title>
+</head>
+<body>
+    <form id="Forms">
+    <input type="text" name="Produto" placeholder="Nome do Produto" id="Produto" required>
+    <input type="number" name="Quantidade" placeholder="Quantidade" id="Quantidade" required>
+    <button type="submit">Inserir</button>
+    </form>
+    <ul id="Lista"></ul>
+    
+</body>
+</html>
